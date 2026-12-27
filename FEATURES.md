@@ -25,7 +25,7 @@ A public documentation repository with a small local reading site. It holds six 
 | Site | index, one page per study, method page; served on `127.0.0.1:6340` |
 | Tests / CI | 25 unittest tests; GitHub Actions is disabled |
 | Guards | gitleaks pre-commit and pre-push hooks; direct pushes to `main` refused |
-| License | No license file, so default copyright applies |
+| License | CC BY 4.0 (see LICENSE) |
 
 ## Contents
 1. What it is and who it's for
@@ -124,7 +124,7 @@ All share one outline: context, problem, constraints, my role, architecture (ill
 - **Some figures are secondhand:** a few come only from the 2026-11-08 private audit, and one validation in The Second Move was AI-scored. Both are labeled.
 - **The Mermaid renderer is a subset:** flowcharts and sequence diagrams only; other diagram types fall back to the source text.
 - **Planned:** publish The Second Move's aggregate Kaggle notebook before 2027-01-06.
-- No license file; no CI.
+- CC BY 4.0 licence (LICENSE); no CI.
 
 ## 9. Change log
 | Date | PR | Change |

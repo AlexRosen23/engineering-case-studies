@@ -213,4 +213,4 @@ loopback port. GitHub Actions is disabled on this repository; everything runs lo
   [Spectral Canary Works](https://github.com/AlexRosen23/spectral-canary-works)
 - Live public project: [LAST LEGEND](https://alexrosen23.github.io/LASTLEGEND/), a browser game with GitHub Actions
   regression tests.
-- No license file is included, so default copyright applies to the write-ups.
+- Copyright (c) 2026 Alex T. Rosen. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): you may share and adapt the write-ups with credit.
